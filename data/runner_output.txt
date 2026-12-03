@@ -1,9 +1,9 @@
 
-📂 Reading report: /tmp/tmpu0928ro4.xlsx
+📂 Reading report: /tmp/tmpx82x_six.xlsx
  Sheet headers (row 1): ['Dags', 'Keðja', 'EAN Númer', 'Heiti verslunar', 'Vöru Nr ', 'Vara', 'Vörunúmer birgja', 'Sala', 'Magn']
- First data row  (row 2): [datetime.datetime(2026, 12, 1, 0, 0), 'Krónan', '5699000030039', 'Krónan Akrabraut', '100208436', 'Tokyo Sushi rækjukatsu maki 8b', 'R0180', 1720.72, 1.0]
- Date: 2026-12-01 00:00:00, Stores: 19, Products: 105
- Date: 2026-12-01 00:00:00, Stores: 19, Products: 105
+ First data row  (row 2): [datetime.datetime(2026, 12, 2, 0, 0), 'Krónan', '5699000030039', 'Krónan Akrabraut', '100208436', 'Tokyo Sushi rækjukatsu maki 8b', 'R0180', 3441.44, 2.0]
+ Date: 2026-12-02 00:00:00, Stores: 19, Products: 102
+ Date: 2026-12-02 00:00:00, Stores: 19, Products: 102
 
 📒 Loading master file...
 
@@ -11,9 +11,9 @@
    No corrupted date rows found in master
 
 â Appending daily data...
- â Appended 19 store rows for 2026-12-01
- â Appended 105 product rows for 2026-12-01
- â Appended 699 store×product rows for 2026-12-01
+ â Appended 19 store rows for 2026-12-02
+ â Appended 102 product rows for 2026-12-02
+ â Appended 731 store×product rows for 2026-12-02
 
 📅 Rebuilding monthly summaries...
  â Monthly stores summary rebuilt (9 months)
@@ -22,20 +22,20 @@
 â Master file saved: /home/runner/work/kronan-automation/kronan-automation/data/Krónan_Master_Skrá.xlsx
   ✓ No historic dates to merge (dashboard ≤ Excel range)
   (marker path)
-✅ Dashboard data updated — 215 days, 24 stores, 157 products
-✅ Store×Product data patched — 143994 product-store-day combos
+✅ Dashboard data updated — 216 days, 24 stores, 157 products
+✅ Store×Product data patched — 144725 product-store-day combos
 [netlify] Deployed → https://kronan-dashboard.netlify.app
   Folder has 2 entries
   Entry: [FolderMetadata] 'Processed'
-  Entry: [FileMetadata] '2026-12-01_Krónan söluskýrsla.xlsx'
-  -> Yielding file: 2026-12-01_Krónan söluskýrsla.xlsx
+  Entry: [FileMetadata] '2026-12-02_Krónan söluskýrsla.xlsx'
+  -> Yielding file: 2026-12-02_Krónan söluskýrsla.xlsx
 
-→ Found: 2026-12-01_Krónan söluskýrsla.xlsx
-  Downloaded (51,406 bytes)
-  $ /opt/hostedtoolcache/Python/3.11.18/x64/bin/python /home/runner/work/kronan-automation/kronan-automation/scripts/kronan_master.py /tmp/tmpu0928ro4.xlsx
+→ Found: 2026-12-02_Krónan söluskýrsla.xlsx
+  Downloaded (53,644 bytes)
+  $ /opt/hostedtoolcache/Python/3.11.18/x64/bin/python /home/runner/work/kronan-automation/kronan-automation/scripts/kronan_master.py /tmp/tmpx82x_six.xlsx
   $ /opt/hostedtoolcache/Python/3.11.18/x64/bin/python /home/runner/work/kronan-automation/kronan-automation/scripts/update_dashboard_data.py
   $ /opt/hostedtoolcache/Python/3.11.18/x64/bin/python /home/runner/work/kronan-automation/kronan-automation/scripts/netlify_deploy.py
-  ✓ Moved → Processed/20261202_074713_2026-12-01_Krónan söluskýrsla.xlsx
-  ✅ Done: 2026-12-01_Krónan söluskýrsla.xlsx
+  ✓ Moved → Processed/20261203_074713_2026-12-02_Krónan söluskýrsla.xlsx
+  ✅ Done: 2026-12-02_Krónan söluskýrsla.xlsx
 [output] processed=true
 ---EXIT:0---
